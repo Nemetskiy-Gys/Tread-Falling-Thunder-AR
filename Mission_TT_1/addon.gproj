@@ -1,0 +1,42 @@
+GameProject {
+ ID "MissionTT1"
+ GUID "6B1C8901BAD4DAB5"
+ TITLE "Mission_TT_1"
+ Dependencies {
+  "597697D81A1EA202" "629B2BA37EFFD577" "6A1F359355C89535" "69FF2C2B633BBC25" "6A176633562AF856" "6A2D401D7F7CE05E" "6AD4C2675D05B8CB" "6A2E312656574339" "F583B9B2D9C0B25B" "5D550926D43F1409" "DEADC0DE00000001" "DEADC0DE00000007" "DEADC0DE00000003" "DEADC0DE00000006" "DEADC0DE00000005" "DEADC0DE00000000" "DEADC0DE00000004" "6ACF29CF396C1940" "595F2BF2F44836FB" "BADC0DEDABBEDA5E" "1337C0DE5DABBEEF" "69A8A34027DA65C5" "672166DE5926F11F" "64EE818E08AFCF94" "699319AAA5BFC57F" "69EEAA01F4A11001" "696EABC620F5193C" "69389797227E64A8" "65AD7CE59E8DB349" "65AD7D0D9941A380" "58D0FB3206B6F859" "69AD3D402EBF15A9" "6B105C24042270DA" "5CA125536EE7430A" "60ED3CC6E7E40221"
+ }
+ Configurations {
+  GameProjectConfig PC {
+   WidgetManagerSettings WidgetManagerSettings "{AC4BE58770485E02}" {
+    StringTables {
+     StringTableDefinition "{6B1EC2E9A867C8AF}" {
+      StringTableSource "{552183CBB93A49B6}tss_localization .st"
+      Languages {
+       LanguageDefinition "{6B1EC2E9641CFFFE}" {
+        Code "en_us"
+        StringTableRuntime "{5815F9D3DAC241F4}tss_localization .en_us.conf"
+       }
+       LanguageDefinition "{6B1EC2E96448DC0E}" {
+        Code "ru_ru"
+        StringTableRuntime "{CA0F73F9CA554A34}tss_localization .ru_ru.conf"
+       }
+      }
+     }
+    }
+   }
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+  GameProjectConfig Xbox {
+   PlatformHardware XBOX_ONE
+  }
+ }
+}

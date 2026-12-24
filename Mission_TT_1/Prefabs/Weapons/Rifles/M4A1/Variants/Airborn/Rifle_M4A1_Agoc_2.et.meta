@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{DBAD19BA27154C1F}Prefabs/Weapons/Rifles/M4A1/Variants/Airborn/Rifle_M4A1_Agoc_2.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,754 @@
+GenericEntity : "{C30939E43230ED0F}Prefabs/Triggers/LL_Trigger_Destroy.et" {
+ components {
+  LL_TriggerDestroy "{69BD22C391CCC3CE}" {
+   m_bBroadcastMessage 0
+   m_bShowInBriefing 0
+   m_aTargets {
+    LL_TriggerDestroyTarget "{6B2CB4CA03295F0C}" {
+     m_sEntityName "SU25_RU_Camo1_bez_BK"
+    }
+    LL_TriggerDestroyTarget "{6B2CB4CA034305D3}" {
+     m_sEntityName "SU25_RU_Camo2_bez_BK"
+    }
+    LL_TriggerDestroyTarget "{6B2CB4CA0378803C}" {
+     m_sEntityName "SU25_RU_Camo3_bez_BK"
+    }
+    LL_TriggerDestroyTarget "{6B2CB4CA04937F01}" {
+     m_sEntityName "SU25_RU_Camo4_bez_BK10"
+    }
+    LL_TriggerDestroyTarget "{6B2CB4CA048D0688}" {
+     m_sEntityName "SU25_RU_Camo4_bez_BK13"
+    }
+    LL_TriggerDestroyTarget "{6B2CB4CA04A597C7}" {
+     m_sEntityName "SU25_RU_Camo4_bez_BK16"
+    }
+    LL_TriggerDestroyTarget "{6B2CB4CA04DC30CC}" {
+     m_sEntityName "SU25_RU_Camo4_bez_BK17"
+    }
+    LL_TriggerDestroyTarget "{6B2CB4CA04F297D7}" {
+     m_sEntityName "SU25_RU_Camo4_bez_BK18"
+    }
+    LL_TriggerDestroyTarget "{6B2CB4CA04EC7F78}" {
+     m_sEntityName "SU25_RU_Camo4_bez_BK19"
+    }
+    LL_TriggerDestroyTarget "{6B2CB4CA0463B338}" {
+     m_sEntityName "SU25_RU_Camo4_bez_BK6"
+    }
+    LL_TriggerDestroyTarget "{6B2CB4CA05E5ACE3}" {
+     m_sEntityName "SU25_RU_Camo4_bez_BK7"
+    }
+    LL_TriggerDestroyTarget "{6B2CB4CA05354C07}" {
+     m_sEntityName "SU25_RU_Camo4_bez_BK8"
+    }
+    LL_TriggerDestroyTarget "{6B2CB4CA0560803D}" {
+     m_sEntityName "SU25_RU_Camo4_bez_BK9"
+    }
+   }
+  }
+ }
+ coords 14726.893 50.907 11763.211
+}
+$grp Vehicle : "{C37DAEDC205C2B5C}Prefabs/Vehicles/FixedWing/SU25/SU25_RU_Camo.et" {
+ SU25_RU_Camo1_bez_BK {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   WCS_Armament_LoadoutComponent "{69E4ACCB000002A1}" {
+    m_ArmamentGroups {
+     WCS_Armament_SlotGroup "{69E4ACCB000003B0}" {
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0110}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0120}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0130}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0140}" {
+      isEnabled 0
+      weaponsInfo {
+       WCS_Armament_WeaponInfo "{69E4ACCB000D0141}" {
+        isEnabled 0
+       }
+      }
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0150}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0160}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0170}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0180}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0190}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D01A0}" {
+      isEnabled 0
+     }
+    }
+   }
+  }
+  coords 14135.81 50.897 11600.294
+  angles 0 21.632 0
+ }
+ SU25_RU_Camo2_bez_BK {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   WCS_Armament_LoadoutComponent "{69E4ACCB000002A1}" {
+    m_ArmamentGroups {
+     WCS_Armament_SlotGroup "{69E4ACCB000003B0}" {
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0110}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0120}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0130}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0140}" {
+      isEnabled 0
+      weaponsInfo {
+       WCS_Armament_WeaponInfo "{69E4ACCB000D0141}" {
+        isEnabled 0
+       }
+      }
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0150}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0160}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0170}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0180}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0190}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D01A0}" {
+      isEnabled 0
+     }
+    }
+   }
+  }
+  coords 13975.244 50.966 11693.28
+  angles 0 38.672 0
+ }
+ SU25_RU_Camo3_bez_BK {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   WCS_Armament_LoadoutComponent "{69E4ACCB000002A1}" {
+    m_ArmamentGroups {
+     WCS_Armament_SlotGroup "{69E4ACCB000003B0}" {
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0110}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0120}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0130}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0140}" {
+      isEnabled 0
+      weaponsInfo {
+       WCS_Armament_WeaponInfo "{69E4ACCB000D0141}" {
+        isEnabled 0
+       }
+      }
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0150}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0160}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0170}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0180}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0190}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D01A0}" {
+      isEnabled 0
+     }
+    }
+   }
+  }
+  coords 14397.454 50.907 11693.598
+  angles 0 179.656 0
+ }
+ SU25_RU_Camo4_bez_BK10 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   WCS_Armament_LoadoutComponent "{69E4ACCB000002A1}" {
+    m_ArmamentGroups {
+     WCS_Armament_SlotGroup "{69E4ACCB000003B0}" {
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0110}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0120}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0130}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0140}" {
+      isEnabled 0
+      weaponsInfo {
+       WCS_Armament_WeaponInfo "{69E4ACCB000D0141}" {
+        isEnabled 0
+       }
+      }
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0150}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0160}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0170}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0180}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0190}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D01A0}" {
+      isEnabled 0
+     }
+    }
+   }
+  }
+  coords 14343.456 50.945 11554.378
+  angles 0 1.38 0
+ }
+ SU25_RU_Camo4_bez_BK13 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   WCS_Armament_LoadoutComponent "{69E4ACCB000002A1}" {
+    m_ArmamentGroups {
+     WCS_Armament_SlotGroup "{69E4ACCB000003B0}" {
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0110}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0120}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0130}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0140}" {
+      isEnabled 0
+      weaponsInfo {
+       WCS_Armament_WeaponInfo "{69E4ACCB000D0141}" {
+        isEnabled 0
+       }
+      }
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0150}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0160}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0170}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0180}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0190}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D01A0}" {
+      isEnabled 0
+     }
+    }
+   }
+  }
+  coords 14336.054 51.315 11915.911
+  angles 0 -32.452 0
+ }
+ SU25_RU_Camo4_bez_BK16 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   WCS_Armament_LoadoutComponent "{69E4ACCB000002A1}" {
+    m_ArmamentGroups {
+     WCS_Armament_SlotGroup "{69E4ACCB000003B0}" {
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0110}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0120}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0130}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0140}" {
+      isEnabled 0
+      weaponsInfo {
+       WCS_Armament_WeaponInfo "{69E4ACCB000D0141}" {
+        isEnabled 0
+       }
+      }
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0150}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0160}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0170}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0180}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0190}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D01A0}" {
+      isEnabled 0
+     }
+    }
+   }
+  }
+  coords 14256.465 51.265 11874.201
+  angles 0 -47.301 0
+ }
+ SU25_RU_Camo4_bez_BK17 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   WCS_Armament_LoadoutComponent "{69E4ACCB000002A1}" {
+    m_ArmamentGroups {
+     WCS_Armament_SlotGroup "{69E4ACCB000003B0}" {
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0110}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0120}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0130}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0140}" {
+      isEnabled 0
+      weaponsInfo {
+       WCS_Armament_WeaponInfo "{69E4ACCB000D0141}" {
+        isEnabled 0
+       }
+      }
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0150}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0160}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0170}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0180}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0190}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D01A0}" {
+      isEnabled 0
+     }
+    }
+   }
+  }
+  coords 14243.736 51.265 11855.065
+  angles 0 -32.452 0
+ }
+ SU25_RU_Camo4_bez_BK18 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   WCS_Armament_LoadoutComponent "{69E4ACCB000002A1}" {
+    m_ArmamentGroups {
+     WCS_Armament_SlotGroup "{69E4ACCB000003B0}" {
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0110}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0120}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0130}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0140}" {
+      isEnabled 0
+      weaponsInfo {
+       WCS_Armament_WeaponInfo "{69E4ACCB000D0141}" {
+        isEnabled 0
+       }
+      }
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0150}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0160}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0170}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0180}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0190}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D01A0}" {
+      isEnabled 0
+     }
+    }
+   }
+  }
+  coords 14244.787 50.953 11560.207
+  angles 0 3.662 0
+ }
+ SU25_RU_Camo4_bez_BK19 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   WCS_Armament_LoadoutComponent "{69E4ACCB000002A1}" {
+    m_ArmamentGroups {
+     WCS_Armament_SlotGroup "{69E4ACCB000003B0}" {
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0110}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0120}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0130}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0140}" {
+      isEnabled 0
+      weaponsInfo {
+       WCS_Armament_WeaponInfo "{69E4ACCB000D0141}" {
+        isEnabled 0
+       }
+      }
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0150}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0160}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0170}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0180}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0190}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D01A0}" {
+      isEnabled 0
+     }
+    }
+   }
+  }
+  coords 14064.201 50.907 11658.261
+  angles 0 24.891 0
+ }
+ SU25_RU_Camo4_bez_BK6 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   WCS_Armament_LoadoutComponent "{69E4ACCB000002A1}" {
+    m_ArmamentGroups {
+     WCS_Armament_SlotGroup "{69E4ACCB000003B0}" {
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0110}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0120}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0130}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0140}" {
+      isEnabled 0
+      weaponsInfo {
+       WCS_Armament_WeaponInfo "{69E4ACCB000D0141}" {
+        isEnabled 0
+       }
+      }
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0150}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0160}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0170}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0180}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0190}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D01A0}" {
+      isEnabled 0
+     }
+    }
+   }
+  }
+  coords 14149.041 50.907 11743.826
+  angles 0 -151.617 0
+ }
+ SU25_RU_Camo4_bez_BK7 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   WCS_Armament_LoadoutComponent "{69E4ACCB000002A1}" {
+    m_ArmamentGroups {
+     WCS_Armament_SlotGroup "{69E4ACCB000003B0}" {
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0110}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0120}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0130}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0140}" {
+      isEnabled 0
+      weaponsInfo {
+       WCS_Armament_WeaponInfo "{69E4ACCB000D0141}" {
+        isEnabled 0
+       }
+      }
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0150}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0160}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0170}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0180}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0190}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D01A0}" {
+      isEnabled 0
+     }
+    }
+   }
+  }
+  coords 14061.028 50.767 11755.525
+  angles 0 -147.717 0
+ }
+ SU25_RU_Camo4_bez_BK8 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   WCS_Armament_LoadoutComponent "{69E4ACCB000002A1}" {
+    m_ArmamentGroups {
+     WCS_Armament_SlotGroup "{69E4ACCB000003B0}" {
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0110}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0120}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0130}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0140}" {
+      isEnabled 0
+      weaponsInfo {
+       WCS_Armament_WeaponInfo "{69E4ACCB000D0141}" {
+        isEnabled 0
+       }
+      }
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0150}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0160}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0170}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0180}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0190}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D01A0}" {
+      isEnabled 0
+     }
+    }
+   }
+  }
+  coords 14309.882 50.906 11672.642
+  angles 0 -178.723 0
+ }
+ SU25_RU_Camo4_bez_BK9 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   WCS_Armament_LoadoutComponent "{69E4ACCB000002A1}" {
+    m_ArmamentGroups {
+     WCS_Armament_SlotGroup "{69E4ACCB000003B0}" {
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0110}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0120}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0130}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0140}" {
+      isEnabled 0
+      weaponsInfo {
+       WCS_Armament_WeaponInfo "{69E4ACCB000D0141}" {
+        isEnabled 0
+       }
+      }
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0150}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0160}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0170}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0180}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D0190}" {
+      isEnabled 0
+     }
+     WCS_Armament_WeaponGroup "{69E4ACCB000D01A0}" {
+      isEnabled 0
+     }
+    }
+   }
+  }
+  coords 14215.502 50.871 11690.501
+  angles 0 -158.731 0
+ }
+}

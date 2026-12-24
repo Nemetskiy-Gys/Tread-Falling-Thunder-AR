@@ -1,0 +1,73 @@
+PolylineShapeEntity DepoTriggers {
+ coords 12651.002 10.843 825.179
+ Points {
+  ShapePoint "{6B2EB030D3E99712}" {
+   Position 0 0.001 0
+  }
+  ShapePoint "{6B2EB030D3E9310F}" {
+   Position 0.276 0.001 0.229
+  }
+  ShapePoint "{6B2EB030DBFD8D74}" {
+   Position -42.008 -0.001 0.421
+  }
+  ShapePoint "{6B2EB030DD518C38}" {
+   Position -45.018 -0.139 -232.28
+  }
+  ShapePoint "{6B2EB030DF832288}" {
+   Position -3.011 0.001 -232.06
+  }
+ }
+ IsClosed 1
+}
+GenericEntity : "{0966A23E54B971A6}Prefabs/Triggers/LL_Trigger_ZoneCapture.et" {
+ components {
+  LL_TriggerZoneCapture "{69BB4EC6DDE48C6F}" {
+   m_sMessage "ВС сша захватили депо "
+   m_sZoneEntityName "DepoTriggers"
+   m_sZoneDisplayName "Депо"
+   m_sAttackerFaction "US"
+   m_sDefenderFaction "RHS_AFRF"
+   m_aFlagNames {
+    "Flag1"
+    "Flag2"
+    "Flag3"
+    "Flag4"
+    "Flag5"
+    "Flag6"
+   }
+   m_aConditions {
+    LL_TriggerFactionCondition "{69BD22C0D8849EA6}" {
+     m_sFaction "US"
+     m_sVersusFaction "RHS_AFRF"
+    }
+    LL_TriggerFactionCondition "{69BD22C261674367}" {
+     m_sFaction "US"
+    }
+   }
+  }
+ }
+ coords 12625.368 10.843 741.99
+}
+PolylineShapeEntity DepoTrigger : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone.et" {
+ coords 12632.722 10.844 705.514
+}
+$grp GenericEntity : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
+ Flag1 {
+  coords 12643.511 22.055 824.923
+ }
+ Flag2 {
+  coords 12612.851 22.431 824.783
+ }
+ Flag3 {
+  coords 12639.644 22.469 594.431
+ }
+ Flag4 {
+  coords 12618.679 22.469 594.318
+ }
+ Flag5 {
+  coords 12624.253 19.529 710.046
+ }
+ Flag6 {
+  coords 12640.584 22.3 744.015
+ }
+}

@@ -1,0 +1,21 @@
+SCR_AIGroup : "{000CD338713F2B5A}Prefabs/AI/Groups/Group_Base.et" {
+ ID "0000000000000001"
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "Lain"
+  }
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    Name "#AR-Group_AirborneRifleSquad"
+    Icon "{AEA07460606095ED}UI/Textures/FieldManual/Gameplay/Navigation/Images/MilitarySymbol/FM_Milsymbol_Infantry_UI.edds"
+    m_aAuthoredLabels + {
+     GROUPSIZE_LARGE FACTION_US
+    }
+   }
+  }
+ }
+ m_faction "US"
+ m_aUnitPrefabSlots {
+  "{9B1640E8783CC751}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Squad_Leader.et" "{AB4EF47DD8216BD5}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader.et" "{12B5178AEB106125}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Automatic Rifleman.et" "{C83D34AF250A4CAC}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier.et" "{3F726A353EE527DA}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Rifleman.et" "{AB4EF47DD8216BD5}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader.et" "{12B5178AEB106125}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Automatic Rifleman.et" "{C83D34AF250A4CAC}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier.et" "{5CB892B981C5B3E2}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Marksman.et"
+ }
+}

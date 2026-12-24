@@ -1,0 +1,54 @@
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ RF_CritLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "ВС рф понесли критические потери"
+    m_sFactionKey "RHS_AFRF"
+    m_iThreshold 5
+   }
+  }
+  coords 13314.1 528.781 -1140.299
+ }
+ US_CritLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "ВС США понесли критические потери"
+    m_sFactionKey "US"
+    m_iThreshold 3
+   }
+  }
+  coords 13311.173 553.62 -1171.865
+ }
+}
+GenericEntity MissionTimer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "ВС США не успела выполнить задачу в отведённое время"
+   m_iSeconds 4800
+  }
+ }
+ coords 13309.148 572.589 -1193.792
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ US_Supremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "ВС США получили численное превосходство над РФ "
+    m_sVersusFaction "RHS_AFRF"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 13309.072 609.419 -1236.542
+ }
+ RF_Supremacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "ВС РФ получили численное превосходство над США"
+    m_sFactionKey "RHS_AFRF"
+    m_sVersusFaction "US"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 13308.444 608.958 -1237.342
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{5CB892B981C5B3E2}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Marksman.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

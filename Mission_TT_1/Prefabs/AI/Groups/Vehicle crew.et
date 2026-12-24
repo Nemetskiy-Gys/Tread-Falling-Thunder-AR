@@ -1,0 +1,21 @@
+SCR_AIGroup : "{000CD338713F2B5A}Prefabs/AI/Groups/Group_Base.et" {
+ ID "0000000000000001"
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "Lain"
+  }
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    Name "#AR-Group_VehicleCrew"
+    Icon "{06707AEC3FB7601A}UI/Textures/FieldManual/Gameplay/Navigation/Images/MilitarySymbol/FM_Milsymbol_Armor_UI.edds"
+    m_aAuthoredLabels + {
+     GROUPSIZE_SMALL FACTION_US
+    }
+   }
+  }
+ }
+ m_faction "US"
+ m_aUnitPrefabSlots {
+  "{095BA8BEF81B61DD}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Character_RHS_USAF_USMC_CrewLdr_2.et" "{B214FD5C643C367A}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Character_RHS_USAF_USMC_Crew_2.et"
+ }
+}

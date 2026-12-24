@@ -1,0 +1,294 @@
+SCR_AIGroup US_KS : "{21E5B35DAF448CE7}Prefabs/AI/Groups/Airborne Platoon Headquarters_PH.et" {
+ components {
+  LL_GroupCallsign "{6B2D5E90CD010A3E}" {
+   m_iCompany 0
+   m_iPlatoon 0
+   m_iSquad 0
+  }
+ }
+ coords 14322.776 50.906 11935.649
+ angles 0 -34.329 0
+ m_aUnitPrefabSlots {
+  "{DC58B981A079ECC2}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Platoon_Leader_PH.et"
+ }
+}
+$grp SCR_AIGroup : "{8869FFCC3073E5E7}Prefabs/AI/Groups/Airborne Rifle Squad_PH.et" {
+ US1 {
+  components {
+   LL_GroupCallsign "{6B2D5E90D4C734D6}" {
+    m_iCompany 0
+    m_iPlatoon 0
+    m_iSquad 1
+   }
+  }
+  coords 14306.235 50.906 11925.395
+  angles 0 -34.905 0
+  m_aUnitPrefabSlots {
+   "{9AFD59C14080D2A2}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Squad_Leader_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{1F79F242D0267A0D}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier_PH.et"
+   "{184F3E0837DACE2F}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Rifleman_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{E98091A7FF0687B9}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Automatic Rifleman_PH.et"
+   "{DBC6BE2181D43685}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Marksman_PH.et"
+  }
+  {
+   GenericEntity : "{A1412DD717914654}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Equipment_US_Gadgets.et" {
+    coords 3.311 0.001 3.787
+    angles 0 -179.992 0
+   }
+  }
+ }
+ US2 {
+  components {
+   LL_GroupCallsign "{6B2D5E90D81477F1}" {
+    m_iCompany 0
+    m_iPlatoon 0
+    m_iSquad 2
+   }
+  }
+  coords 14281.289 50.907 11909.011
+  angles 0 -33.958 0
+  m_aUnitPrefabSlots {
+   "{9AFD59C14080D2A2}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Squad_Leader_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{1F79F242D0267A0D}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier_PH.et"
+   "{184F3E0837DACE2F}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Rifleman_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{E98091A7FF0687B9}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Automatic Rifleman_PH.et"
+   "{DBC6BE2181D43685}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Marksman_PH.et"
+  }
+  {
+   GenericEntity : "{A1412DD717914654}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Equipment_US_Gadgets.et" {
+    coords 2.961 -0.001 3.375
+    angles 0 179.037 0
+   }
+  }
+ }
+ US3 {
+  components {
+   LL_GroupCallsign "{6B2D5E90DC6A5553}" {
+    m_iCompany 0
+    m_iPlatoon 0
+    m_iSquad 3
+   }
+  }
+  coords 14260.351 50.906 11895.142
+  angles 0 -32.927 0
+  m_aUnitPrefabSlots {
+   "{9AFD59C14080D2A2}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Squad_Leader_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{1F79F242D0267A0D}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier_PH.et"
+   "{184F3E0837DACE2F}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Rifleman_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{E98091A7FF0687B9}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Automatic Rifleman_PH.et"
+   "{DBC6BE2181D43685}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Marksman_PH.et"
+  }
+  {
+   GenericEntity : "{A1412DD717914654}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Equipment_US_Gadgets.et" {
+    coords 3.139 0 2.846
+    angles 0 177.829 0
+   }
+  }
+ }
+ US4 {
+  components {
+   LL_GroupCallsign "{6B2D5E90E21EA12E}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 0
+   }
+  }
+  coords 14236.467 50.906 11878.668
+  angles 0 -34.259 0
+  m_aUnitPrefabSlots {
+   "{9AFD59C14080D2A2}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Squad_Leader_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{1F79F242D0267A0D}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier_PH.et"
+   "{184F3E0837DACE2F}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Rifleman_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{E98091A7FF0687B9}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Automatic Rifleman_PH.et"
+   "{DBC6BE2181D43685}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Marksman_PH.et"
+  }
+  {
+   GenericEntity : "{A1412DD717914654}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Equipment_US_Gadgets.et" {
+    coords 2.398 0 2.916
+    angles 0 179.117 0
+   }
+  }
+ }
+ US5 {
+  components {
+   LL_GroupCallsign "{6B2D5E90E7B43C86}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 1
+   }
+  }
+  coords 14205.979 50.906 11885.323
+  angles 0 56.909 0
+  m_aUnitPrefabSlots {
+   "{9AFD59C14080D2A2}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Squad_Leader_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{1F79F242D0267A0D}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier_PH.et"
+   "{184F3E0837DACE2F}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Rifleman_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{E98091A7FF0687B9}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Automatic Rifleman_PH.et"
+   "{1F79F242D0267A0D}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier_PH.et"
+   "{DBC6BE2181D43685}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Marksman_PH.et"
+  }
+  {
+   GenericEntity : "{A1412DD717914654}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Equipment_US_Gadgets.et" {
+    coords 4.262 0.001 3.129
+    angles 0 -2.15 0
+   }
+  }
+ }
+ US6 {
+  components {
+   LL_GroupCallsign "{6B2D5E90EDA2A8BF}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 2
+   }
+  }
+  coords 14186.108 50.906 11913.19
+  angles 0 54.937 0
+  m_aUnitPrefabSlots {
+   "{9AFD59C14080D2A2}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Squad_Leader_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{1F79F242D0267A0D}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier_PH.et"
+   "{184F3E0837DACE2F}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Rifleman_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{E98091A7FF0687B9}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Automatic Rifleman_PH.et"
+   "{1F79F242D0267A0D}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier_PH.et"
+   "{DBC6BE2181D43685}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Marksman_PH.et"
+  }
+  {
+   GenericEntity : "{A1412DD717914654}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Equipment_US_Gadgets.et" {
+    coords 2.85 0 3.703
+    angles 0 -0.178 0
+   }
+  }
+ }
+ US7 {
+  components {
+   LL_GroupCallsign "{6B2D5E90F434659F}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 3
+   }
+  }
+  coords 14299.375 50.906 11985.408
+  angles 0 -124.933 0
+  m_aUnitPrefabSlots {
+   "{9AFD59C14080D2A2}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Squad_Leader_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{1F79F242D0267A0D}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier_PH.et"
+   "{184F3E0837DACE2F}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Rifleman_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{E98091A7FF0687B9}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Automatic Rifleman_PH.et"
+   "{1F79F242D0267A0D}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier_PH.et"
+   "{DBC6BE2181D43685}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Marksman_PH.et"
+  }
+  {
+   GenericEntity : "{A1412DD717914654}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Equipment_US_Gadgets.et" {
+    coords 4.091 0 4.967
+    angles 0 179.692 0
+   }
+  }
+ }
+ US8 {
+  components {
+   LL_GroupCallsign "{6B2D5E90FBA386EF}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 0
+   }
+  }
+  coords 14316.63 50.905 11960.471
+  angles 0 -125.314 0
+  m_aUnitPrefabSlots {
+   "{9AFD59C14080D2A2}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Squad_Leader_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{1F79F242D0267A0D}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier_PH.et"
+   "{184F3E0837DACE2F}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Rifleman_PH.et"
+   "{594899EFC47BFC71}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Team_Leader_PH.et"
+   "{E98091A7FF0687B9}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Automatic Rifleman_PH.et"
+   "{1F79F242D0267A0D}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Grenadier_PH.et"
+   "{DBC6BE2181D43685}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Airborn_Marksman_PH.et"
+  }
+  {
+   GenericEntity : "{A1412DD717914654}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Equipment_US_Gadgets.et" {
+    coords 3.014 0.001 4.543
+    angles 0 -179.927 0
+   }
+  }
+ }
+}
+$grp SCR_AIGroup : "{A24D67D7D3320BD4}Prefabs/AI/Groups/Aircrew.et" {
+ AIR1 {
+  components {
+   LL_GroupCallsign "{6B2D5E90858C7418}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 1
+   }
+  }
+  coords 14279.179 50.906 11960.632
+  angles 0 -37.518 0
+  m_aUnitPrefabSlots {
+   "{1491F68482212FEC}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Character_RHS_USAF_USMC_HeliPilot.et"
+   "{1491F68482212FEC}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Character_RHS_USAF_USMC_HeliPilot.et"
+   ""
+  }
+  {
+   Vehicle AUS_UH60_armed2 : "{48F288F5BFF10D8B}Prefabs/Vehicles/Helicopters/AUS_MH60/AUS_UH60_armed.et" {
+    components {
+     LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+      m_sGroupName "AIR1"
+     }
+    }
+    coords 0.566 -0.005 15.094
+    angles 0 138.69 0
+   }
+   GenericEntity : "{A1412DD717914654}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Equipment_US_Gadgets.et" {
+    coords 0.633 0 2.432
+    angles 0 -175.648 0
+   }
+  }
+ }
+ AIR2 {
+  components {
+   LL_GroupCallsign "{6B2D5E9089116484}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 2
+   }
+  }
+  coords 14209.421 50.861 11918.941
+  angles 0 -27.698 0
+  m_aUnitPrefabSlots {
+   "{1491F68482212FEC}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Character_RHS_USAF_USMC_HeliPilot.et"
+   "{1491F68482212FEC}Prefabs/Characters/Factions/BLUFOR/AIRBORN_BLU/Character_RHS_USAF_USMC_HeliPilot.et"
+  }
+  {
+   Vehicle AUS_UH60_armed1 : "{48F288F5BFF10D8B}Prefabs/Vehicles/Helicopters/AUS_MH60/AUS_UH60_armed.et" {
+    components {
+     LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+      m_sGroupName "AIR2"
+     }
+    }
+    coords 0.746 0.027 14.06
+    angles 0 141.127 0
+   }
+   GenericEntity : "{A1412DD717914654}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Equipment_US_Gadgets.et" {
+    coords 0.359 0.045 2.004
+    angles 0 178.71 0
+   }
+  }
+ }
+}
+SCR_EditorRestrictionZoneEntity US_Zone : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ coords 14254.615 50.907 11933.192
+}
