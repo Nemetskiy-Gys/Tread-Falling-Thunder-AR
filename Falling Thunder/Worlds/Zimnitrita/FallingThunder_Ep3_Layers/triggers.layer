@@ -1,0 +1,82 @@
+GenericEntity ValsDestroyed : "{C30939E43230ED0F}Prefabs/Triggers/LL_Trigger_Destroy.et" {
+ components {
+  LL_TriggerDestroy "{69BD22C391CCC3CE}" {
+   m_sMessage "Все три комплекса «Вал» уничтожены. Победа США"
+   m_aTargets {
+    LL_TriggerDestroyTarget "{6B3F7D9E62D197FF}" {
+     m_sEntityName "Val1"
+     m_sDisplayName "3К360 «Вал» №1"
+     m_bClickable 0
+    }
+    LL_TriggerDestroyTarget "{6B3F9339264E0F76}" {
+     m_sEntityName "Val2"
+     m_sDisplayName "3К360 «Вал» №2"
+     m_bClickable 0
+    }
+    LL_TriggerDestroyTarget "{6B3F97174018904F}" {
+     m_sEntityName "Val3"
+     m_sDisplayName "3К360 «Вал» №3"
+     m_bClickable 0
+    }
+   }
+   m_fStatPoints 20
+   m_fStatMaxPerPlayer 1
+  }
+ }
+ coords 12661 10.9 690
+}
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ LossesUS {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Силы США понесли критические потери. Победа РФ"
+    m_sFactionKey "RHS_USAF"
+    m_iThreshold 5
+   }
+  }
+  coords 12665 10.9 690
+ }
+ LossesRF {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Силы РФ понесли критические потери. Победа США"
+    m_sFactionKey "RHS_AFRF"
+    m_iThreshold 3
+   }
+  }
+  coords 12669 10.9 690
+ }
+}
+GenericEntity Timer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Время эпизода истекло. Силы США не уничтожили все комплексы «Вал». Победа РФ"
+   m_iSeconds 4800
+  }
+ }
+ coords 12673 10.9 690
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ SupremacyUS {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа США. Создан четырёхкратный перевес численности над силами РФ"
+    m_sFactionKey "RHS_USAF"
+    m_sVersusFaction "RHS_AFRF"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 12677 10.9 690
+ }
+ SupremacyRF {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа РФ. Создан четырёхкратный перевес численности над силами США"
+    m_sFactionKey "RHS_AFRF"
+    m_sVersusFaction "RHS_USAF"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 12681 10.9 690
+ }
+}

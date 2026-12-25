@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B024DA2B1AE7DC74}Prefabs/Characters/Factions/BLUFOR/US_Airborne/FT_Character_USAirborne_GL_Parachute.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

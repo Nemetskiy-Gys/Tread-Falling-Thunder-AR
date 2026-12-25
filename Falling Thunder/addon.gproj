@@ -1,0 +1,22 @@
+GameProject {
+ ID "FallingThunder"
+ GUID "6B1C8901BAD4DAB5"
+ TITLE "Falling Thunder"
+ Dependencies {
+  "58D0FB3206B6F859" "699319AAA5BFC57F" "69FF2C2B633BBC25" "69AD3D402EBF15A9" "597697D81A1EA202" "595F2BF2F44836FB" "DEADC0DE00000003" "69389797227E64A8" "6B105C24042270DA" "69EEAA01F4A11001" "629B2BA37EFFD577" "64CB39E57377C861" "DEADC0DE00000005" "6B839DC070C33006"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

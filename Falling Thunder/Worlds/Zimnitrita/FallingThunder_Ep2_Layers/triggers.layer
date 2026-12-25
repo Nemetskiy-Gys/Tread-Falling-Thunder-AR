@@ -1,0 +1,129 @@
+PolylineShapeEntity Administration {
+ components {
+  LL_StatZoneComponent "{6AD54B6FE4A73B51}" {
+  }
+ }
+ coords 11727.316 30.822 11882.28
+ Points {
+  ShapePoint "{6B3FEAF1748AC8C4}" {
+   Position 0 0 0
+  }
+  ShapePoint "{6B3FB57AD223FB66}" {
+   Position 6.751 0 20.499
+  }
+  ShapePoint "{6B3F559590C754EC}" {
+   Position 16.938 0 17.067
+  }
+  ShapePoint "{6B3FD187B534D513}" {
+   Position 15.271 0 11.446
+  }
+  ShapePoint "{6B3FB9FACED4D4D3}" {
+   Position 19.357 0 10.063
+  }
+  ShapePoint "{6B3FA5DFC06E68D5}" {
+   Position 16.385 0 0.795
+  }
+  ShapePoint "{6B3FC2FB37C96E84}" {
+   Position 12.082 0 2.144
+  }
+  ShapePoint "{6B3FC8396F567C11}" {
+   Position 10.178 0 -3.211
+  }
+ }
+ IsClosed 1
+}
+GenericEntity AdministrationCapture : "{0966A23E54B971A6}Prefabs/Triggers/LL_Trigger_ZoneCapture.et" {
+ components {
+  LL_TriggerZoneCapture "{69BB4EC6DDE48C6F}" {
+   m_sMessage "Силы РФ захватили администрацию. Победа РФ"
+   m_sZoneEntityName "Administration"
+   m_sZoneDisplayName "администрация"
+   m_sAttackerFaction "RHS_AFRF"
+   m_sDefenderFaction "RHS_USAF"
+   m_aFlagNames {
+    "Flag1"
+    "Flag2"
+   }
+   m_fStatPoints 20
+   m_fStatMaxPerPlayer 1
+   m_aConditions {
+    LL_TriggerFactionCondition "{69BD22C0D8849EA6}" {
+     m_sFaction "RHS_AFRF"
+     m_sVersusFaction "RHS_USAF"
+     m_fVersusMultiplier 3
+    }
+    LL_TriggerFactionCondition "{69BD22C261674367}" {
+     m_sFaction "RHS_AFRF"
+     m_iVersusNumber 1
+    }
+   }
+   m_fHoldSeconds 180
+  }
+ }
+ coords 11733.438 41.881 11887.551
+}
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ LossesUS {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Силы США понесли критические потери. Победа РФ"
+    m_sFactionKey "RHS_USAF"
+    m_iThreshold 3
+   }
+  }
+  coords 11720 30.8 11915
+ }
+ LossesRF {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Силы РФ понесли критические потери. Победа США"
+    m_sFactionKey "RHS_AFRF"
+    m_iThreshold 5
+   }
+  }
+  coords 11724 30.8 11915
+ }
+}
+GenericEntity Timer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Время эпизода истекло. Силы РФ не захватили администрацию. Победа США"
+   m_iSeconds 4800
+  }
+ }
+ coords 11728 30.8 11915
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ SupremacyUS {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа США. Создан четырёхкратный перевес численности над силами РФ"
+    m_sFactionKey "RHS_USAF"
+    m_sVersusFaction "RHS_AFRF"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 11732 30.8 11915
+ }
+ SupremacyRF {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа РФ. Создан четырёхкратный перевес численности над силами США"
+    m_sFactionKey "RHS_AFRF"
+    m_sVersusFaction "RHS_USAF"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 11736 30.8 11915
+ }
+}
+$grp GenericEntity : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
+ Flag1 {
+  coords 11737.496 42.67 11895.725
+  angles -2.877 0 0
+ }
+ Flag2 {
+  coords 11734.025 42.74 11885.733
+  angles -2.877 0 0
+ }
+}

@@ -1,0 +1,158 @@
+PolylineShapeEntity Airfield {
+ components {
+  LL_StatZoneComponent "{6AD54B6FE4A73B51}" {
+  }
+ }
+ coords 14252.836 50.906 11767.632
+ Points {
+  ShapePoint "{6B3FF63FAB1917D9}" {
+   Position -0.809 0 -2.711
+  }
+  ShapePoint "{6B3F39321E1C8007}" {
+   Position 4.104 0 1.458
+  }
+  ShapePoint "{6B3FC9D6C7A13AFD}" {
+   Position 43.048 0 31.648
+  }
+  ShapePoint "{6B3FE70E2BF01D11}" {
+   Position 12.945 0 74.533
+  }
+  ShapePoint "{6B3F23995E52132C}" {
+   Position -17.127 0 55.674
+  }
+  ShapePoint "{6B3F38C23E0E4F3F}" {
+   Position -45.962 0.002 100.192
+  }
+  ShapePoint "{6B3FAAC9CF4D7AED}" {
+   Position -69.305 0.001 85.379
+  }
+  ShapePoint "{6B3F3E5D74AF1765}" {
+   Position -85.913 -0.014 110.245
+  }
+  ShapePoint "{6B3F24F8F5449E0F}" {
+   Position -132.06 0 79.718
+  }
+  ShapePoint "{6B3F86C26F2E64EA}" {
+   Position -134.475 -0.031 73.783
+  }
+  ShapePoint "{6B3FC9480C7E34BE}" {
+   Position -117.122 0.001 46.948
+  }
+ }
+ IsClosed 1
+}
+GenericEntity AirfieldContest : "{2B3F9CB67479CFE7}Prefabs/Triggers/LL_Trigger_ZoneContest.et" {
+ components {
+  LL_TriggerZoneContest "{6A0F2E564940880E}" {
+   m_bBroadcastMessage 0
+   m_sZoneEntityName "Airfield"
+   m_sZoneDisplayName "военный аэродром"
+   m_sAttackerFaction "RHS_USAF"
+   m_sDefenderFaction "RHS_AFRF"
+   m_aFlagNames {
+    "Flag1"
+    "Flag2"
+    "Flag3"
+   }
+   m_fStatPoints 20
+   m_fStatMaxPerPlayer 1
+   m_fCaptureSeconds 120
+   m_fDominationRatio 2
+  }
+ }
+ coords 14230.086 50.907 11803.206
+}
+GenericEntity JetsDestroyed : "{C30939E43230ED0F}Prefabs/Triggers/LL_Trigger_Destroy.et" {
+ components {
+  LL_TriggerDestroy "{69BD22C391CCC3CE}" {
+   m_sMessage "Все Су-25 уничтожены. Победа США"
+   m_aTargets {
+    LL_TriggerDestroyTarget "{6B3F2BEBF26A3D14}" {
+     m_sEntityName "SU25_1"
+     m_sDisplayName "Су-25 №1"
+    }
+    LL_TriggerDestroyTarget "{6B3F5F68EBB18232}" {
+     m_sEntityName "SU25_2"
+     m_sDisplayName "Су-25 №2"
+    }
+    LL_TriggerDestroyTarget "{6B3F21013677B427}" {
+     m_sEntityName "SU25_3"
+     m_sDisplayName "Су-25 №3"
+    }
+    LL_TriggerDestroyTarget "{6B3FCF777270B9E2}" {
+     m_sEntityName "SU25_4"
+     m_sDisplayName "Су-25 №4"
+    }
+   }
+   m_fStatPoints 20
+   m_fStatMaxPerPlayer 1
+  }
+ }
+ coords 14186 50.9 11880
+}
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ LossesUS {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Силы США понесли критические потери. Победа РФ"
+    m_sFactionKey "RHS_USAF"
+    m_iThreshold 5
+   }
+  }
+  coords 14190 50.9 11880
+ }
+ LossesRF {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Силы РФ понесли критические потери. Победа США"
+    m_sFactionKey "RHS_AFRF"
+    m_iThreshold 3
+   }
+  }
+  coords 14194 50.9 11880
+ }
+}
+GenericEntity Timer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Время эпизода истекло. Побеждает сторона, удерживающая аэродром"
+   m_iSeconds 4800
+  }
+ }
+ coords 14198 50.9 11880
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ SupremacyUS {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа США. Создан четырёхкратный перевес численности над силами РФ"
+    m_sFactionKey "RHS_USAF"
+    m_sVersusFaction "RHS_AFRF"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 14202 50.9 11880
+ }
+ SupremacyRF {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Победа РФ. Создан четырёхкратный перевес численности над силами США"
+    m_sFactionKey "RHS_AFRF"
+    m_sVersusFaction "RHS_USAF"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 14206 50.9 11880
+ }
+}
+$grp GenericEntity : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
+ Flag1 {
+  coords 14140.453 58.992 11823.57
+ }
+ Flag2 {
+  coords 14202.641 61.989 11817.704
+ }
+ Flag3 {
+  coords 14246.656 61.479 11797.406
+ }
+}
