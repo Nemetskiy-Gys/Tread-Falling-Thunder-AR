@@ -1,0 +1,8 @@
+Projectile : "{98EC9C526AFBA282}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_HE_O832DU.et" {
+ ID "5098E3DEA78F878B"
+ components {
+  RplComponent "{51A2B9D6823E09EC}" {
+   "Rpl State Override" Runtime
+  }
+ }
+}

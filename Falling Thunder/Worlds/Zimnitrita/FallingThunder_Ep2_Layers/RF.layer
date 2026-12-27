@@ -85,13 +85,13 @@ $grp Vehicle : "{D9B91FAB817A6033}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_tra
     MultiSlots {
      MultiSlotConfiguration "{5A60D38EDB3709A9}" {
       SlotTemplate InventoryStorageSlot Bandages {
-       Prefab "{98EC9C526AFBA282}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_HE_O832DU.et"
+       Prefab "{6B4F2D51C8E07A13}Prefabs/Weapons/Ammo/FT_Ammo_Shell_82mm_HE_O832DU.et"
       }
       NumSlots 30
      }
      MultiSlotConfiguration "{6B3F20F583D72CE2}" {
       SlotTemplate InventoryStorageSlot Smoke {
-       Prefab "{A544A2C131DE2C64}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_Smoke_D832DU.et"
+       Prefab "{6B4F2D518A3B94D6}Prefabs/Weapons/Ammo/FT_Ammo_Shell_82mm_Smoke_D832DU.et"
       }
       NumSlots 25
      }
@@ -119,13 +119,13 @@ $grp Vehicle : "{D9B91FAB817A6033}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_tra
     MultiSlots {
      MultiSlotConfiguration "{5A60D38EDB3709A9}" {
       SlotTemplate InventoryStorageSlot Bandages {
-       Prefab "{98EC9C526AFBA282}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_HE_O832DU.et"
+       Prefab "{6B4F2D51C8E07A13}Prefabs/Weapons/Ammo/FT_Ammo_Shell_82mm_HE_O832DU.et"
       }
       NumSlots 30
      }
      MultiSlotConfiguration "{6B3F20F583D72CE2}" {
       SlotTemplate InventoryStorageSlot Smoke {
-       Prefab "{A544A2C131DE2C64}Prefabs/Weapons/Ammo/Ammo_Shell_82mm_Smoke_D832DU.et"
+       Prefab "{6B4F2D518A3B94D6}Prefabs/Weapons/Ammo/FT_Ammo_Shell_82mm_Smoke_D832DU.et"
       }
       NumSlots 25
      }
